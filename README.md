@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=720&height=60&lines=Khalid+Isazade;Full-stack+Developer;AI+Integration+%C2%B7+Automation;Building+products+people+use" alt="Khalid Isazade" />
+<h1>Khalid Isazade</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=560&height=36&lines=Full-stack+Developer;AI+Integration+%C2%B7+Automation;Building+products+people+use" alt="Full-stack Developer · AI Integration · Automation" />
 
 <p>
   <b>Full-stack developer</b> who ships products end to end:<br/>
